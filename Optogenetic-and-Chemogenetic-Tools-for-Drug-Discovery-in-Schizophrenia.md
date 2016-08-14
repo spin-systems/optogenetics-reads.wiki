@@ -13,5 +13,17 @@ Kätzel, D., & Kullmann, D. M. (2015) [[Optogenetic and Chemogenetic Tools for D
 - evience ⇒ struct abnormalities in brains, but symptoms only  understood via func of __large distributed neural circuits__ ∴ "touches on the frontiers of knowledge of the fundamental workings of the brain"
   - ~explains poor understanding of pathyophysiological mech. and ltd treatment options
   - until recently, ability to study nervous tissue at circuit level has been ltd, changed via optical and chemical remote control of neuronal firing, using light-sensitive / chemically gated, heterologously expressed ion channels + pumps (opto and chemogenetics)
-  - 
-- 
+  - just a few years: func of indiv cells in intact computing neural circuits demonstrated with "unprecedented directness"  
+  
+  > Optogenetic actuators targeted to the appropriate cell types can, for example, improve behavioural deficits in rodents that model conditions such as anxiety, anhedonia or Parkinsonian bradykinesia upon optical illumination of the tissue. Similar manipulations in either normal or genetically modified animals are likely to shed light on schizophrenia, both by revealing the origins and mechanisms of its symptoms and by identifying cellular targets for their treatment. Within this endeavour, the dissection of negative and cognitive symptoms is an especially important challenge. These include anhedonia, avolition and apathy, as well as deficits in concentrating, problem-solving ability and learning, and respond poorly to current treatments. They also represent the greater share of the disease burden (not least because they are chronic), and correlate with poor outcome. Furthermore, they are more accessible to behavioural phenotyping in animal models of the disease than positive symptoms.
+
+- reveal origins and mechanisms of symptoms of schizophrenia
+  - ID symptoms (origins, mechanisms)
+  - ID cellular targets
+- ...within this, dissection of -ve and cognitive symptoms is especially important
+  - e.g. anhedonia, avolition and apathy, as well as concentration deficits, problem-solving ability and learning
+  - chronic, represent greater share of disease burden
+  - correlate w/ poor outcome
+  - __more accessible to animal models of disease than +ve symptoms__
+
+> This chapter will describe various ways in which optogenetics and chemogenetics can be deployed to aid drug discovery for schizophrenia, focusing on hands-on advice on how to implement those tools in the lab.
