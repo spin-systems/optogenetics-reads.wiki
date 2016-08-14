@@ -1,0 +1,3 @@
+Kätzel, D., & Kullmann, D. M. (2015) [[Optogenetic and Chemogenetic Tools for Drug Discovery in Schizophrenia]]. In _Drug Discovery for Schizophrenia_ (pp. 234-272). <sup>[:beginner:doi](http://dx.doi.org/10.1039/9781782622499-00234)</sup>
+---
+> Since the development of pharmacotherapy by antipsychotics in the 1950s, only a few major innovations have been made in drugs for schizophrenia, pointing to a general stagnation of the field. Drug Discovery for Schizophrenia covers new insights in the field of schizophrenia with an aim to advance scientists' and clinicians' understanding in this area and to fuel drug discovery.
