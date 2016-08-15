@@ -11,6 +11,6 @@ Inspired by Andrej Karpathy's [paper-notes](https://github.com/karpathy/paper-no
 
 ## Papers
 
-Year|Authors | Paper 
----|---|---
-2015|Kätzel & Kullmann|[[Optogenetic and Chemogenetic Tools for Drug Discovery in Schizophrenia]]. In _Drug Discovery for Schizophrenia_ (pp. 234-272). <sup>[:beginner:doi](http://dx.doi.org/10.1039/9781782622499-00234)</sup>
+ Year | Authors | :paperclip:  | :link: 
+ ---  |   ---   |  ---  | ---
+2015|Kätzel & Kullmann|[[Optogenetic and Chemogenetic Tools for Drug Discovery in Schizophrenia]]. In _Drug Discovery for Schizophrenia_ (pp. 234-272). | <sup>[:beginner:doi](http://dx.doi.org/10.1039/9781782622499-00234)</sup>
