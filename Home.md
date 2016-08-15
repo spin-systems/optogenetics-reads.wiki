@@ -16,6 +16,8 @@ These notes will form part of [spin.systems](http://spin.systems) while retainin
 
 ---
 
+#### Note to motivated readers
+
 - :exclamation: To annotate papers without creating a similar infrastructure, see: [_shortscience_](http://www.shortscience.org)   
 
   > see also: [_shortscience_ Chrome extension](https://github.com/ProofByConstruction/better-explanations/tree/master/tools/arxiv-shortscience)
