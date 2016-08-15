@@ -57,3 +57,12 @@ Kätzel, D., & Kullmann, D. M. (2015) [[Optogenetic and Chemogenetic Tools for D
 
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/opto-chemogenetic-actuators.gif)
 
+## Optogenetic activation
+
+- ChR2 is the principal optogenetic tool for activiating neurons (incl. many variants)
+  - 1st light-gated IC developed
+  - original version had very low single channel conductance
+  - point mutations increased conductance and variety of genetic methods to increase gnxpr levels
+  - reliable to drive cells with spike-timing precision to freq's near highest firing rates seen _in vivo_ (200 Hz in some fast-spiking neurons)
+
+> The sensitivity of such opsins to light can be expressed as quantum efficiency and channel conductance, but for practical applications it is often easier to refer to the light power required to bring ChR2-expressing neurons to firing threshold. Because light is rapidly attenuated and scattered in the brain, depending on its wavelength, this requirement needs to take into account the distance from the light source and its colour. Moreover, neurons differ in their intrinsic excitability and degree of expression of ChR2. As a rough guide, 5–10 ms pulses of blue (peak activation 473 nm, although light in the range 405–488 nm can be used) laser-light of 5–10 mW total optical power are sufficient to drive action potentials in neurons up to 0.5–1.0 mm away (e.g. from the end of the optical fibre inserted into the brain36) in vivo. Some derivatives of ChR2 remain in a conducting state after the light pulse has terminated. Such opsins, commonly known as “stabilized step-function opsins” (SSFOs) are less useful for temporally precise manipulation of neuronal excitability, and are more akin to chemogenetic activation, albeit triggered by a light pulse: a blue (473 nm) light pulse of 2–5 s will open SSFO-channels of the state-of-the-art version ChR2 “CS/DA” (C128S/D156A) for at least 30 min.37,38 SSFOs have two advantages. Firstly, the light sensitivity is increased by two orders of magnitude, because they effectively integrate photons, so that tissue further away from the light source can be activated. Secondly, animals can be disconnected from the optical fibre after the initial pulse and, for example, inserted into an operant box for behavioural tests. Moreover, SSFOs can be switched off by brief illumination with yellow light.
