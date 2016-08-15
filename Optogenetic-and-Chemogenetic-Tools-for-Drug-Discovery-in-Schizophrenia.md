@@ -87,3 +87,104 @@ Some ChR2-derived opsins remain in a conducting state (after the light pulse has
 - G<sub>q</sub>-coupled modified human muscarinic receptor 3 hM3Dq is “arguably tool of choice” [as of 2015] 
     - Rendered insensitive to natural ligand ACh by changing 2 aa but activated by clozapine-N-oxide 
     - CNO is normally pharmacologically inert clozapine metabolite… unlike ChR2, hM3Dq doesn’t give cation conductance, but exerts excitatory action indirectly through PLC and Ca ([Alexander 2009](http://dx.doi.org/10.1016/j.neuron.2009.06.014))
+
+- Also vanilloid receptor (rare, but Cre-expressible throughout body)... activated by chem. actuator capsaicin 
+  
+
+### Optogenetic inhibition
+
+  
+
+- The suite of genetically targetable inhibitors largely mirrors that of exciters 
+- The 1st optogenetic inhib was mut K+ channel, SPARK, no longer used ∵ constitues a leak-current 
+  
+
+...via [Fluke Corporation](http://www.fluke.com/fluke/uses/comunidad/fluke-news-plus/articlecategories/electrical/leakagebasics):
+
+  
+
+&gt; In any electrical installation, some current will flow through the protective ground conductor to ground. This is usually called leakage current. Leakage current most commonly flows in the insulation surrounding conductors and in the filters protecting electronic equipment around the home or office. So what's the problem? On circuits protected by GFCIs (Ground Fault Current Interrupters), leakage current can cause unnecessary and intermittent tripping. In extreme cases, it can cause a rise in voltage on accessible conductive parts.
+
+  
+
+- ...A few years later, the light-driven Cl piump NpHR or [Halorhodopsin](https://en.wikipedia.org/wiki/Halorhodopsin) was developed 
+    - Gradinaru et al., (Deisseroth lab) 
+        - ([2009](http://dx.doi.org/10.1016/j.cell.2010.02.037)) eNpHR: a Natronomonas halorhodopsin enhanced for optogenetic applications 
+        - ([2010](http://dx.doi.org/10.1007/s11068-008-9027-6)) Molecular and Cellular Approaches for Diversifying and Extending Optogenetics 
+
+    - ^ above paper referred to as ‘[Optogenetics 3.0](http://www.sciencedirect.com/science/article/pii/S0092867410002928)’ in the editorial 
+        - “The functions of ChR2 and NpHR are complementary, which enables bidirectional control of neuronal activity. “ 
+
+    - Together suite of papers describe how to avoid aggregation, toxicity etc 
+
+  
+
+Halorhodopsin (NpHR) is currently the most widely used tool for optogenetic silencing only surpassed in performance by the Jaws chloride pump ([2014](http://dx.doi.org/10.1038/nn.3752))
+
+- All tools commercially available as [adeno-associated viruses](https://en.wikipedia.org/wiki/Adeno-associated_virus) (AAVs) 
+  
+
+### Chemogenetic inhibition
+
+  
+
+Again, on the chemical side, 2 inhibition strategies:
+
+- Metabotropic signalling via a G_i-coupled modified human muscarinic receptor 4 (hM4Di) “which is activated again by CNO, but not by ACh” 
+- Downstream cascade has ≥3 potential means for silencing neuronal activity:  
+    - Activation of G-protein coupled inwardly rectifying K+ channels ([GIRK](https://en.wikipedia.org/wiki/G_protein-coupled_inwardly-rectifying_potassium_channel)) via the βγ -subunit, a decrease of cAMP levels and inhib of presynaptic Ca2+ channels ⇒ attentuation of synaptic transmission as observed for native M4 receptors 
+        - [Shirey 08](http://dx.doi.org/10.1038/nchembio.2007.55), [Stachniak 14](http://pubs.rsc.org/en/content/coiresolver?coi=1%3ACAS%3A528%3ADC%252BC2cXhtFyjtLzE), [Katzel 14](http://dx.doi.org/10.1038/ncomms4847) 
+        - Hyperpolarisation of GIRK opening may reduce but not totally abolish spiking… action on Ca2+ channels may shut down syn transmission esp when hM4Di receptors are expressed highly in the pre-synapse (more important of 2 effects maybe) 
+
+    - 2nd way is ligand-gated Cl channels, from 2-partite Glu and ivermectin-gated Cl channel of C. elegans, more practical tools emerged both based on mammalian Gly receptors [or more convenient iteration] 
+        - … difficult, systemic injections needed, components not widely available 
+
+### Silencing of synaptic transmission
+
+  
+
+As just mentioned, silencing syn output is an alt strategu to silencing neuronal activity 
+
+- Global hM4Di activation both hyperpolarises neurons and affects syn output: 
+    - the 2 actions can in principle be dissociated… 
+        - Wouldn’t interfere with presyn neuron, and can potentially modify distinct projections from a population of presyn neurons independently by local infusion of the agonist 
+
+  
+
+&gt; To date, it is unclear how well-suited commonly used light-gated chloride and proton pumps are for silencing of synaptic transmission: their hyperpolarizing effects might be too weak to abolish synaptic transmission effectively. However, more powerful, third or fourth generation optogenetic silencers might prove useful in that respect, as illustrated by a pioneering study using eNpHR3.0.Another alternative is the use of light-gated G-protein-coupled receptors (GPCRs). One of the pioneering publications in the field of optogenetics demonstrated that the native rat rhodopsin 4, a Gi/o-coupled GPCR, leads to activation of potassium and inactivation of voltage-gated calcium channels in the same way as native M2 and M4 receptors, and that it can inhibit both neuronal activity and synaptic transmission.
+
+  
+
+&gt; Other tools to silence synaptic transmission rely on the destruction of components of the synaptic release machinery, and hence lack temporal precision in the order of seconds, minutes or hours. In the context of schizophrenia-related research, the most notable application of this strategy is the use of virally expressed tetanus-toxin light chain (which cleaves vesicle-associated membrane protein 2), specifically in parvalbumin-positive interneurons of the dorsal hippocampus, to demonstrate the necessity of these neurons for spatial working, but not reference, memory ([Murray 2011](http://dx.doi.org/10.1038/nn.2751)).
+
+  
+
+### Ablation of cells
+
+  
+
+- Targeted [ablation](https://en.wikipedia.org/wiki/Cell_ablation) [note: laser or toxin-promoter genetic insert ⇒ tissue death] of a population of cells is “less attractive” given “refined and temporally controlled approaches” described, but may be “the most straightforward method to demo the necessity of a specific type for a certain psychological/physiological function” [without later intervention] 
+- Success at this achieved with diphtheria toxin A or dipht toxin receptor from a genomic locus 
+  
+
+### Optochemical genetics and optical pharmacology
+
+  
+
+- Some of the first optogenetic actuators relied on mammalian ICs, optically controlled at the time by uncaging of their agonist (e.g. P2X2, TRPV1) or photoisomerisation of a linker, which would move the agonist in and out of the binding pocket (e.g. SPARK). 
+- The photoisomerisation strategy using “photoswitched tethered ligands” (attached to artificially introduced AAs) has high temporal resolution (cf. microbial opsins) and doesn’t need continuous supply of caged agonist 
+    - Johannes, and Trauner (2014) "[The in vivo chemistry of photoswitched tethered ligands.](http://www.sciencedirect.com/science/article/pii/S1367593114000921)" Current opinion in chemical biology 21 (2014): 121-127.” 
+
+- ...once the tether is established by bioconjugation, used just like regular optogenetics 
+    - ∴ developed further ⇒ optochemical genetics: usually native ICs modified to contain reactive AA (usually Cys) and transfected to cell types of interest 
+    - &gt; The PTL is applied as a second component, which consists of the agonist of the native channel, a photoswitch (usually an azobenzene) and a reactive group (e.g. [maleimide](https://en.wikipedia.org/wiki/Maleimide)) to connect to the reactive residue introduced at the right position of the channel to allow the agonist to bind to the binding pocket. Using this principle, a fast, light-gated excitatory ionotropic glutamate-receptor termed LiGluR ([Volgraf 2006](http://dx.doi.org/10.1038/nchembio756)), light-gated metabotropic glutamate receptors 2, 3 and 6, light-gated Kv1.3, Kv3.1, Kv3.4 and Kv7.2 potassium channels and an inhibitory potassium-conducting glutamate receptor termed HyLighter ([Janovjak 2010](http://dx.doi.org/10.1038/nn.2589)) have been developed. 
+
+- Not just tools for their own sake but to investigate the function of “a particular receptor in a particular cell type within operating neural circuits.” 
+    - PTLs can attach to unmodified ICs as well as artificially introduced AAs, incl. AChR, TRPV1, K+ channels... 
+    - These may be useful as “a kind of optically switchable pharmacology, if native receptors are to be switched rapidly within a single experiment.” 
+  
+---
+
+<sup>`TODO:finish`</sup>
+
+- Up to start of 10.2.8 (Optogenetic Interference with Subcellular Signalling)
