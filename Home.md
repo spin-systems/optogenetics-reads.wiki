@@ -5,9 +5,8 @@
 These notes will form part of [spin.systems](http://spin.systems) while retaining Wiki format, developing linkages of concepts (producing a static site), aligned with [permut.co](http://permut.co) notes (graphs/maths/ANNs &c), feeding my science blog [biochemistri.es](http://biochemistri.es).
 
 - [permut.co :: About](http://permut.co/about/)
-- [wiki :: Meta: Website design note](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-design-note)
-- [wiki :: Meta: Website graph implementation](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-graph-implementation)
-  - [wiki :: Permutation graphs and copermutations](https://github.com/lmmx/copermut/wiki/Permutation-graphs-and-copermutations)
+- see: 1. [design note](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-design-note) 2. [graph implementation](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-graph-implementation)
+  - see also: on [permutation graphs and copermutations](https://github.com/lmmx/copermut/wiki/Permutation-graphs-and-copermutations)
 
 ## Papers
 
