@@ -12,7 +12,7 @@ These notes will form part of [spin.systems](http://spin.systems) while retainin
 
 Papers are provided for reader convenience of an 'URL-adjourned journal club', _via_ Google Spaces rooms (designed for small groups of colleagues to share things in).
 
-- :rocket: denotes a post in a Google Spaces _space_, :globe_with_meridians: is the associated invitation link.
+- :rocket: denotes an associated post in a Google Spaces _space_, :globe_with_meridians: is its invitation link.
 
  Year | Authors | :paperclip:  | :link: | :space_invader: 
  ---  |   ---   |     ---      |  ---   |    ---
