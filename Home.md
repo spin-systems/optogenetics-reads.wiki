@@ -28,4 +28,4 @@ Papers are provided for reader convenience of an 'URL-adjourned journal club', _
 
 #### Fair use disclaimer
 
-> <sub>Please contact me if there are disputes over this closed discussion forum being [fair use](https://github.com/lmmx/copermut/wiki/URL-adjourned-journal--club) (papers are being shared privately here, not as full text, just images, as I would expect to do with 'offline' colleagues).</sub>
+> <sub>Papers are being shared privately here, not as full text, just images, as I would expect to do with 'offline' colleagues. As they are not 'discoverable' from those looking for papers, just from those looking at my research notes, I see it as facilitating the email requests I would inevitably receive anyway. Please contact me if there are disputes over this closed discussion forum being [fair use](https://github.com/lmmx/copermut/wiki/URL-adjourned-journal--club)</sub>
