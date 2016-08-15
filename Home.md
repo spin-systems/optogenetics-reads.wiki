@@ -8,7 +8,7 @@ These notes will form part of [spin.systems](http://spin.systems) while retainin
 - `see:` 1. [design note](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-design-note) 2. [graph implementation](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-graph-implementation)
 - `see also:` preliminary ideas on [permutation graphs and copermutations](https://github.com/lmmx/copermut/wiki/Permutation-graphs-and-copermutations)
 
-## Reading list
+## Readings
 
  Year | Authors | :paperclip:  | :link: 
  ---  |   ---   |  ---  | ---
