@@ -7,7 +7,7 @@ These notes will form part of [spin.systems](http://spin.systems) while retainin
 - [permut.co :: About](http://permut.co/about/)
 - [wiki :: Meta: Website design note](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-design-note)
 - [wiki :: Meta: Website graph implementation](https://github.com/lmmx/copermut/wiki/Meta%3A-Website-graph-implementation)
-  - [wiki :: Permutation graphs and copermutations](https://github.com/lmmx/copermut/wiki/Permutation-graphs-and-copermutations) (ideas via Pascal)
+  - [wiki :: Permutation graphs and copermutations](https://github.com/lmmx/copermut/wiki/Permutation-graphs-and-copermutations) (thought promulgation, in dedication to Pascal)
 
 ## Papers
 
