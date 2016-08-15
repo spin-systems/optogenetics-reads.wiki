@@ -103,7 +103,7 @@ Some ChR2-derived opsins remain in a conducting state (after the light pulse has
 
   
 
-&gt; In any electrical installation, some current will flow through the protective ground conductor to ground. This is usually called leakage current. Leakage current most commonly flows in the insulation surrounding conductors and in the filters protecting electronic equipment around the home or office. So what's the problem? On circuits protected by GFCIs (Ground Fault Current Interrupters), leakage current can cause unnecessary and intermittent tripping. In extreme cases, it can cause a rise in voltage on accessible conductive parts.
+> In any electrical installation, some current will flow through the protective ground conductor to ground. This is usually called leakage current. Leakage current most commonly flows in the insulation surrounding conductors and in the filters protecting electronic equipment around the home or office. So what's the problem? On circuits protected by GFCIs (Ground Fault Current Interrupters), leakage current can cause unnecessary and intermittent tripping. In extreme cases, it can cause a rise in voltage on accessible conductive parts.
 
   
 
@@ -150,12 +150,10 @@ As just mentioned, silencing syn output is an alt strategu to silencing neuronal
         - Wouldn’t interfere with presyn neuron, and can potentially modify distinct projections from a population of presyn neurons independently by local infusion of the agonist 
 
   
-
-&gt; To date, it is unclear how well-suited commonly used light-gated chloride and proton pumps are for silencing of synaptic transmission: their hyperpolarizing effects might be too weak to abolish synaptic transmission effectively. However, more powerful, third or fourth generation optogenetic silencers might prove useful in that respect, as illustrated by a pioneering study using eNpHR3.0.Another alternative is the use of light-gated G-protein-coupled receptors (GPCRs). One of the pioneering publications in the field of optogenetics demonstrated that the native rat rhodopsin 4, a Gi/o-coupled GPCR, leads to activation of potassium and inactivation of voltage-gated calcium channels in the same way as native M2 and M4 receptors, and that it can inhibit both neuronal activity and synaptic transmission.
+> To date, it is unclear how well-suited commonly used light-gated chloride and proton pumps are for silencing of synaptic transmission: their hyperpolarizing effects might be too weak to abolish synaptic transmission effectively. However, more powerful, third or fourth generation optogenetic silencers might prove useful in that respect, as illustrated by a pioneering study using eNpHR3.0.Another alternative is the use of light-gated G-protein-coupled receptors (GPCRs). One of the pioneering publications in the field of optogenetics demonstrated that the native rat rhodopsin 4, a Gi/o-coupled GPCR, leads to activation of potassium and inactivation of voltage-gated calcium channels in the same way as native M2 and M4 receptors, and that it can inhibit both neuronal activity and synaptic transmission.
 
   
-
-&gt; Other tools to silence synaptic transmission rely on the destruction of components of the synaptic release machinery, and hence lack temporal precision in the order of seconds, minutes or hours. In the context of schizophrenia-related research, the most notable application of this strategy is the use of virally expressed tetanus-toxin light chain (which cleaves vesicle-associated membrane protein 2), specifically in parvalbumin-positive interneurons of the dorsal hippocampus, to demonstrate the necessity of these neurons for spatial working, but not reference, memory ([Murray 2011](http://dx.doi.org/10.1038/nn.2751)).
+> Other tools to silence synaptic transmission rely on the destruction of components of the synaptic release machinery, and hence lack temporal precision in the order of seconds, minutes or hours. In the context of schizophrenia-related research, the most notable application of this strategy is the use of virally expressed tetanus-toxin light chain (which cleaves vesicle-associated membrane protein 2), specifically in parvalbumin-positive interneurons of the dorsal hippocampus, to demonstrate the necessity of these neurons for spatial working, but not reference, memory ([Murray 2011](http://dx.doi.org/10.1038/nn.2751)).
 
   
 
@@ -176,8 +174,9 @@ As just mentioned, silencing syn output is an alt strategu to silencing neuronal
     - Johannes, and Trauner (2014) "[The in vivo chemistry of photoswitched tethered ligands.](http://www.sciencedirect.com/science/article/pii/S1367593114000921)" Current opinion in chemical biology 21 (2014): 121-127.” 
 
 - ...once the tether is established by bioconjugation, used just like regular optogenetics 
-    - ∴ developed further ⇒ optochemical genetics: usually native ICs modified to contain reactive AA (usually Cys) and transfected to cell types of interest 
-    - &gt; The PTL is applied as a second component, which consists of the agonist of the native channel, a photoswitch (usually an azobenzene) and a reactive group (e.g. [maleimide](https://en.wikipedia.org/wiki/Maleimide)) to connect to the reactive residue introduced at the right position of the channel to allow the agonist to bind to the binding pocket. Using this principle, a fast, light-gated excitatory ionotropic glutamate-receptor termed LiGluR ([Volgraf 2006](http://dx.doi.org/10.1038/nchembio756)), light-gated metabotropic glutamate receptors 2, 3 and 6, light-gated Kv1.3, Kv3.1, Kv3.4 and Kv7.2 potassium channels and an inhibitory potassium-conducting glutamate receptor termed HyLighter ([Janovjak 2010](http://dx.doi.org/10.1038/nn.2589)) have been developed. 
+    - ∴ developed further ⇒ optochemical genetics: usually native ICs modified to contain reactive AA (usually Cys) and transfected to cell types of interest   
+
+    > The PTL is applied as a second component, which consists of the agonist of the native channel, a photoswitch (usually an azobenzene) and a reactive group (e.g. [maleimide](https://en.wikipedia.org/wiki/Maleimide)) to connect to the reactive residue introduced at the right position of the channel to allow the agonist to bind to the binding pocket. Using this principle, a fast, light-gated excitatory ionotropic glutamate-receptor termed LiGluR ([Volgraf 2006](http://dx.doi.org/10.1038/nchembio756)), light-gated metabotropic glutamate receptors 2, 3 and 6, light-gated Kv1.3, Kv3.1, Kv3.4 and Kv7.2 potassium channels and an inhibitory potassium-conducting glutamate receptor termed HyLighter ([Janovjak 2010](http://dx.doi.org/10.1038/nn.2589)) have been developed. 
 
 - Not just tools for their own sake but to investigate the function of “a particular receptor in a particular cell type within operating neural circuits.” 
     - PTLs can attach to unmodified ICs as well as artificially introduced AAs, incl. AChR, TRPV1, K+ channels... 
