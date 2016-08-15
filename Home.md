@@ -10,9 +10,9 @@ These notes will form part of [spin.systems](http://spin.systems) while retainin
 
 ## Readings
 
- Year | Authors | :paperclip:  | :link: 
- ---  |   ---   |  ---  | ---
-2015|Kätzel & Kullmann|[[Optogenetic and Chemogenetic Tools for Drug Discovery in Schizophrenia]]. In _Drug Discovery for Schizophrenia_. | <sup>[:beginner:doi](http://dx.doi.org/10.1039/9781782622499-00234)</sup>
+ Year | Authors | :paperclip:  | :link: | :space_invader: 
+ ---  |   ---   |     ---      |  ---   |    ---
+2015|Kätzel & Kullmann|[[Optogenetic and Chemogenetic Tools for Drug Discovery in Schizophrenia]]. In _Drug Discovery for Schizophrenia_. | <sup>[:beginner:doi](http://dx.doi.org/10.1039/9781782622499-00234)</sup>|[ :rocket: ](https://spaces.google.com/space/3836232491762886610/post/Ugw6rXv4AnfT8qTq-Tt4AaABBw/)
 
 ---
 
