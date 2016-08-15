@@ -18,8 +18,6 @@ Papers are provided for reader convenience of an 'URL-adjourned journal club', _
  ---  |   ---   |     ---      |  ---   |    ---
 2015|Kätzel & Kullmann|[[Optogenetic and Chemogenetic Tools for Drug Discovery in Schizophrenia]]. In _Drug Discovery for Schizophrenia_. | <sup>[:beginner:doi](http://dx.doi.org/10.1039/9781782622499-00234)</sup>|[ :rocket: ](https://spaces.google.com/space/3836232491762886610/post/Ugw6rXv4AnfT8qTq-Tt4AaABBw/) [<sup> :globe_with_meridians: </sup>](https://goo.gl/spaces/xDSAMkbxvYMEw6rq9)
 
-- Please contact me if there are disputes over this closed discussion forum being [fair use](https://github.com/lmmx/copermut/wiki/URL-adjourned-journal--club) (papers are being shared privately here, not as full text, just images, as I would expect to do with 'offline' colleagues).
-
 ---
 
 #### Note to motivated readers
@@ -27,3 +25,7 @@ Papers are provided for reader convenience of an 'URL-adjourned journal club', _
 - :exclamation: To annotate papers without creating a similar infrastructure, see: [_shortscience_](http://www.shortscience.org)   
 
   > see also: [_shortscience_ Chrome extension](https://github.com/ProofByConstruction/better-explanations/tree/master/tools/arxiv-shortscience)
+
+#### Fair use disclaimer
+
+> <sub>Please contact me if there are disputes over this closed discussion forum being [fair use](https://github.com/lmmx/copermut/wiki/URL-adjourned-journal--club) (papers are being shared privately here, not as full text, just images, as I would expect to do with 'offline' colleagues).</sub>
